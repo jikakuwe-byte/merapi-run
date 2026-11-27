@@ -20,6 +20,16 @@ export function hashNoise(ix, iz, seed = 7) {
   return (((h ^ (h >>> 16)) >>> 0) % 10000) / 10000;
 }
 
+/** A random number in [lo, hi) from a seeded generator. */
+export function range(rnd, lo, hi) {
+  return lo + rnd() * (hi - lo);
+}
+
+/** Pick one element of an array with a seeded generator. */
+export function pick(rnd, arr) {
+  return arr[Math.floor(rnd() * arr.length) % arr.length];
+}
+
 /** Bilinear-smoothed value noise at continuous coordinates. */
 export function valueNoise(x, z, seed = 7) {
   const ix = Math.floor(x);
