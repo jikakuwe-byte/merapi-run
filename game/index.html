@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Merapi Run — fly a tiny courier plane through eight rings over a volcanic island, then land the mail at Kuntul Field. An offline flight game in static files.">
+<meta name="theme-color" content="#0a1420">
+<title>Merapi Run — Island Courier</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0a1420; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Merapi Run: fly the courier plane through eight rings over a volcanic island, then land at Kuntul Field"></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
